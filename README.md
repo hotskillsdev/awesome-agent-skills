@@ -1,8 +1,8 @@
 # Awesome Agent Skills: ranked by real growth on [HotSkills.dev](https://hotskills.dev/)
 
-Agent skills (`SKILL.md`) for Claude Code, Codex, Cursor and other agents, ranked by real GitHub growth. Rebuilt every day from [HotSkills.dev](https://hotskills.dev/), which tracks 8.4k skill repositories; rankings refresh every hour.
+Agent skills (`SKILL.md`) for Claude Code, Codex, Cursor and other agents, ranked by real GitHub growth. Rebuilt every day from [HotSkills.dev](https://hotskills.dev/), which tracks 8.7k skill repositories; rankings refresh every hour.
 
-**Last update: Dec 22, 2026** · [Live leaderboard](https://hotskills.dev/) · [Rising now](https://hotskills.dev/rising/) · [Hot Monday newsletter](https://hotskills.dev/newsletter/)
+**Last update: Dec 23, 2026** · [Live leaderboard](https://hotskills.dev/) · [Rising now](https://hotskills.dev/rising/) · [Hot Monday newsletter](https://hotskills.dev/newsletter/)
 
 ## Contents
 
@@ -21,16 +21,16 @@ Repositories with at least 500 GitHub stars, ranked by star growth over the last
 
 | # | Skill | What it does | Stars | 7 days |
 |--:|---|---|--:|--:|
-| 1 | [PopostAI/popost](https://hotskills.dev/skill/popostai-popost/) <sub>[GitHub](https://github.com/PopostAI/popost)</sub> | Reproduce reference videos with new content; create, reproduce and edit social image posts; save supported… | 8.3k | +658.9% |
-| 2 | [Leonxlnx/cinetic](https://hotskills.dev/skill/leonxlnx-cinetic/) <sub>[GitHub](https://github.com/Leonxlnx/cinetic)</sub> | Cinematic launch films and motion design from code, directed by your coding agent. | 9.6k | +408.6% |
-| 3 | [doorlessai/explainer-video](https://hotskills.dev/skill/doorlessai-explainer-video/) <sub>[GitHub](https://github.com/doorlessai/explainer-video)</sub> | Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern… | 5.2k | +195.7% |
-| 4 | [allswebtech/hoprig](https://hotskills.dev/skill/allswebtech-hoprig/) <sub>[GitHub](https://github.com/allswebtech/hoprig)</sub> | Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub… | 1.2k | +70.1% |
-| 5 | [anomalyco/baku](https://hotskills.dev/skill/anomalyco-baku/) <sub>[GitHub](https://github.com/anomalyco/baku)</sub> | Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python) | 1.4k | +70.0% |
-| 6 | [cayden970207/nb3-pixel-character-craft](https://hotskills.dev/skill/cayden970207-nb3-pixel-character-craft/) <sub>[GitHub](https://github.com/cayden970207/nb3-pixel-character-craft)</sub> | Use this skill when creating, restyling, animating, or extracting true-pixel 2D game character sprite sheets… | 1.4k | +68.9% |
-| 7 | [brianlee0113/hire-your-mck](https://hotskills.dev/skill/brianlee0113-hire-your-mck/) <sub>[GitHub](https://github.com/brianlee0113/hire-your-mck)</sub> | Build consulting-style PowerPoint decks (McKinsey-style storyline, action titles, one message per slide)… | 2.1k | +48.7% |
-| 8 | [mankidev/antialgorithm](https://hotskills.dev/skill/mankidev-antialgorithm/) <sub>[GitHub](https://github.com/mankidev/antialgorithm)</sub> | Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open… | 2.1k | +43.8% |
-| 9 | [google-gemini/gemini-skills](https://hotskills.dev/skill/google-gemini-gemini-skills/) <sub>[GitHub](https://github.com/google-gemini/gemini-skills)</sub> | Skills for the Gemini API, SDK and model/agent interactions | 7.7k | +43.4% |
-| 10 | [komako-workshop/stringers](https://hotskills.dev/skill/komako-workshop-stringers/) <sub>[GitHub](https://github.com/komako-workshop/stringers)</sub> | Use whenever the user asks ANY question about building, validating, pricing, growing, designing, or shipping… | 2k | +42.7% |
+| 1 | [azakhary/humanoit](https://hotskills.dev/skill/azakhary-humanoit/) <sub>[GitHub](https://github.com/azakhary/humanoit)</sub> | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and… | 7k | +579.5% |
+| 2 | [Leonxlnx/cinetic](https://hotskills.dev/skill/leonxlnx-cinetic/) <sub>[GitHub](https://github.com/Leonxlnx/cinetic)</sub> | Cinematic launch films and motion design from code, directed by your coding agent. | 10.9k | +391.7% |
+| 3 | [PopostAI/popost](https://hotskills.dev/skill/popostai-popost/) <sub>[GitHub](https://github.com/PopostAI/popost)</sub> | Reproduce reference videos with new content; create, reproduce and edit social image posts; save supported… | 9.3k | +236.1% |
+| 4 | [nexu-io/opentv](https://hotskills.dev/skill/nexu-io-opentv/) <sub>[GitHub](https://github.com/nexu-io/opentv)</sub> | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click… | 2.3k | +231.5% |
+| 5 | [doorlessai/explainer-video](https://hotskills.dev/skill/doorlessai-explainer-video/) <sub>[GitHub](https://github.com/doorlessai/explainer-video)</sub> | Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern… | 5.6k | +108.4% |
+| 6 | [cayden970207/nb3-pixel-character-craft](https://hotskills.dev/skill/cayden970207-nb3-pixel-character-craft/) <sub>[GitHub](https://github.com/cayden970207/nb3-pixel-character-craft)</sub> | Use this skill when creating, restyling, animating, or extracting true-pixel 2D game character sprite sheets… | 1.5k | +64.5% |
+| 7 | [anomalyco/baku](https://hotskills.dev/skill/anomalyco-baku/) <sub>[GitHub](https://github.com/anomalyco/baku)</sub> | Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python) | 1.4k | +49.7% |
+| 8 | [brianlee0113/hire-your-mck](https://hotskills.dev/skill/brianlee0113-hire-your-mck/) <sub>[GitHub](https://github.com/brianlee0113/hire-your-mck)</sub> | Build consulting-style PowerPoint decks (McKinsey-style storyline, action titles, one message per slide)… | 2.1k | +43.8% |
+| 9 | [google-gemini/gemini-skills](https://hotskills.dev/skill/google-gemini-gemini-skills/) <sub>[GitHub](https://github.com/google-gemini/gemini-skills)</sub> | Skills for the Gemini API, SDK and model/agent interactions | 7.8k | +42.5% |
+| 10 | [komako-workshop/stringers](https://hotskills.dev/skill/komako-workshop-stringers/) <sub>[GitHub](https://github.com/komako-workshop/stringers)</sub> | Use whenever the user asks ANY question about building, validating, pricing, growing, designing, or shipping… | 2.1k | +40.8% |
 
 ## Most starred
 
@@ -38,31 +38,31 @@ The largest agent skill repositories by GitHub stars. [Full leaderboard](https:/
 
 | # | Skill | What it does | Stars | 7 days |
 |--:|---|---|--:|--:|
-| 1 | [mattpocock/skills](https://hotskills.dev/skill/mattpocock-skills/) <sub>[GitHub](https://github.com/mattpocock/skills)</sub> | Skills for Real Engineers. Straight from my .agents directory. | 355k | +1.9% |
-| 2 | [obra/superpowers](https://hotskills.dev/skill/obra-superpowers/) <sub>[GitHub](https://github.com/obra/superpowers)</sub> | An agentic skills framework & software development methodology that works. | 342k | +1.1% |
-| 3 | [affaan-m/ECC](https://hotskills.dev/skill/affaan-m-ecc/) <sub>[GitHub](https://github.com/affaan-m/ECC)</sub> | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first… | 326.5k | +0.9% |
-| 4 | [NousResearch/hermes-agent](https://hotskills.dev/skill/nousresearch-hermes-agent/) <sub>[GitHub](https://github.com/NousResearch/hermes-agent)</sub> | The agent that grows with you | 275.3k | +0.9% |
-| 5 | [multica-ai/andrej-karpathy-skills](https://hotskills.dev/skill/multica-ai-andrej-karpathy-skills/) <sub>[GitHub](https://github.com/multica-ai/andrej-karpathy-skills)</sub> | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code… | 242.6k | +0.5% |
-| 6 | [DietrichGebert/ponytail](https://hotskills.dev/skill/dietrichgebert-ponytail/) <sub>[GitHub](https://github.com/DietrichGebert/ponytail)</sub> | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | 218k | +1.9% |
-| 7 | [anthropics/skills](https://hotskills.dev/skill/anthropics-skills/) <sub>[GitHub](https://github.com/anthropics/skills)</sub> | Public repository for Agent Skills | 210.7k | +1.1% |
+| 1 | [mattpocock/skills](https://hotskills.dev/skill/mattpocock-skills/) <sub>[GitHub](https://github.com/mattpocock/skills)</sub> | Skills for Real Engineers. Straight from my .agents directory. | 355.8k | +1.8% |
+| 2 | [obra/superpowers](https://hotskills.dev/skill/obra-superpowers/) <sub>[GitHub](https://github.com/obra/superpowers)</sub> | An agentic skills framework & software development methodology that works. | 342.6k | +1.0% |
+| 3 | [affaan-m/ECC](https://hotskills.dev/skill/affaan-m-ecc/) <sub>[GitHub](https://github.com/affaan-m/ECC)</sub> | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first… | 327.1k | +1.0% |
+| 4 | [NousResearch/hermes-agent](https://hotskills.dev/skill/nousresearch-hermes-agent/) <sub>[GitHub](https://github.com/NousResearch/hermes-agent)</sub> | The agent that grows with you | 275.6k | +0.8% |
+| 5 | [multica-ai/andrej-karpathy-skills](https://hotskills.dev/skill/multica-ai-andrej-karpathy-skills/) <sub>[GitHub](https://github.com/multica-ai/andrej-karpathy-skills)</sub> | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code… | 242.8k | +0.5% |
+| 6 | [DietrichGebert/ponytail](https://hotskills.dev/skill/dietrichgebert-ponytail/) <sub>[GitHub](https://github.com/DietrichGebert/ponytail)</sub> | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | 218.5k | +1.8% |
+| 7 | [anthropics/skills](https://hotskills.dev/skill/anthropics-skills/) <sub>[GitHub](https://github.com/anthropics/skills)</sub> | Public repository for Agent Skills | 211.1k | +1.1% |
 | 8 | [Significant-Gravitas/AutoGPT](https://hotskills.dev/skill/significant-gravitas-autogpt/) <sub>[GitHub](https://github.com/Significant-Gravitas/AutoGPT)</sub> | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed… | 188.7k | +0.1% |
-| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://hotskills.dev/skill/nextlevelbuilder-ui-ux-pro-max-skill/) <sub>[GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)</sub> | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | 166.6k | +1.5% |
-| 10 | [garrytan/gstack](https://hotskills.dev/skill/garrytan-gstack/) <sub>[GitHub](https://github.com/garrytan/gstack)</sub> | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own… | 145.3k | +0.8% |
-| 11 | [Leonxlnx/taste-skill](https://hotskills.dev/skill/leonxlnx-taste-skill/) <sub>[GitHub](https://github.com/Leonxlnx/taste-skill)</sub> | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of… | 132.2k | +2.0% |
-| 12 | [pbakaus/impeccable](https://hotskills.dev/skill/pbakaus-impeccable/) <sub>[GitHub](https://github.com/pbakaus/impeccable)</sub> | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit… | 129.4k | +2.0% |
-| 13 | [JuliusBrussee/caveman](https://hotskills.dev/skill/juliusbrussee-caveman/) <sub>[GitHub](https://github.com/JuliusBrussee/caveman)</sub> | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller… | 128.2k | +1.0% |
-| 14 | [addyosmani/agent-skills](https://hotskills.dev/skill/addyosmani-agent-skills/) <sub>[GitHub](https://github.com/addyosmani/agent-skills)</sub> | Production-grade engineering skills for AI coding agents. | 126.2k | +0.9% |
-| 15 | [thedotmack/claude-mem](https://hotskills.dev/skill/thedotmack-claude-mem/) <sub>[GitHub](https://github.com/thedotmack/claude-mem)</sub> | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions… | 123.8k | +0.6% |
-| 16 | [paperclipai/paperclip](https://hotskills.dev/skill/paperclipai-paperclip/) <sub>[GitHub](https://github.com/paperclipai/paperclip)</sub> | The open-source app everyone uses to manage agents at work | 123.6k | +1.2% |
-| 17 | [tt-a1i/archify](https://hotskills.dev/skill/tt-a1i-archify/) <sub>[GitHub](https://github.com/tt-a1i/archify)</sub> | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types… | 113.1k | +2.0% |
-| 18 | [nexu-io/open-design](https://hotskills.dev/skill/nexu-io-open-design/) <sub>[GitHub](https://github.com/nexu-io/open-design)</sub> | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes… | 113.1k | +0.6% |
-| 19 | [heygen-com/hyperframes](https://hotskills.dev/skill/heygen-com-hyperframes/) <sub>[GitHub](https://github.com/heygen-com/hyperframes)</sub> | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… | 111.7k | +4.8% |
-| 20 | [KnowifyLab/Understand-Anything](https://hotskills.dev/skill/knowifylab-understand-anything/) <sub>[GitHub](https://github.com/KnowifyLab/Understand-Anything)</sub> | Graphs that teach \> graphs that impress. Turn any code into an interactive knowledge graph you can explore… | 97.3k | +0.8% |
+| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://hotskills.dev/skill/nextlevelbuilder-ui-ux-pro-max-skill/) <sub>[GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)</sub> | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | 167.8k | +2.0% |
+| 10 | [garrytan/gstack](https://hotskills.dev/skill/garrytan-gstack/) <sub>[GitHub](https://github.com/garrytan/gstack)</sub> | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own… | 145.5k | +0.8% |
+| 11 | [Leonxlnx/taste-skill](https://hotskills.dev/skill/leonxlnx-taste-skill/) <sub>[GitHub](https://github.com/Leonxlnx/taste-skill)</sub> | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of… | 132.6k | +2.0% |
+| 12 | [pbakaus/impeccable](https://hotskills.dev/skill/pbakaus-impeccable/) <sub>[GitHub](https://github.com/pbakaus/impeccable)</sub> | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit… | 129.9k | +2.0% |
+| 13 | [JuliusBrussee/caveman](https://hotskills.dev/skill/juliusbrussee-caveman/) <sub>[GitHub](https://github.com/JuliusBrussee/caveman)</sub> | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller… | 128.3k | +1.0% |
+| 14 | [addyosmani/agent-skills](https://hotskills.dev/skill/addyosmani-agent-skills/) <sub>[GitHub](https://github.com/addyosmani/agent-skills)</sub> | Production-grade engineering skills for AI coding agents. | 126.4k | +0.8% |
+| 15 | [thedotmack/claude-mem](https://hotskills.dev/skill/thedotmack-claude-mem/) <sub>[GitHub](https://github.com/thedotmack/claude-mem)</sub> | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions… | 123.9k | +0.6% |
+| 16 | [paperclipai/paperclip](https://hotskills.dev/skill/paperclipai-paperclip/) <sub>[GitHub](https://github.com/paperclipai/paperclip)</sub> | The open-source app everyone uses to manage agents at work | 123.8k | +1.2% |
+| 17 | [tt-a1i/archify](https://hotskills.dev/skill/tt-a1i-archify/) <sub>[GitHub](https://github.com/tt-a1i/archify)</sub> | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types… | 113.5k | +1.8% |
+| 18 | [nexu-io/open-design](https://hotskills.dev/skill/nexu-io-open-design/) <sub>[GitHub](https://github.com/nexu-io/open-design)</sub> | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes… | 113.2k | +0.6% |
+| 19 | [heygen-com/hyperframes](https://hotskills.dev/skill/heygen-com-hyperframes/) <sub>[GitHub](https://github.com/heygen-com/hyperframes)</sub> | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… | 112.5k | +3.7% |
+| 20 | [KnowifyLab/Understand-Anything](https://hotskills.dev/skill/knowifylab-understand-anything/) <sub>[GitHub](https://github.com/KnowifyLab/Understand-Anything)</sub> | Graphs that teach \> graphs that impress. Turn any code into an interactive knowledge graph you can explore… | 97.4k | +0.8% |
 | 21 | [odysseus-dev/odysseus](https://hotskills.dev/skill/odysseus-dev-odysseus/) <sub>[GitHub](https://github.com/odysseus-dev/odysseus)</sub> | Self-hosted AI workspace. | 96.5k | +0.1% |
-| 22 | [career-ops-hq/career-ops](https://hotskills.dev/skill/career-ops-hq-career-ops/) <sub>[GitHub](https://github.com/career-ops-hq/career-ops)</sub> | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings… | 90k | +1.4% |
-| 23 | [cloudflare/security-audit-skill](https://hotskills.dev/skill/cloudflare-security-audit-skill/) <sub>[GitHub](https://github.com/cloudflare/security-audit-skill)</sub> | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | 89.5k | +1.7% |
-| 24 | [mvanhorn/last30days-skill](https://hotskills.dev/skill/mvanhorn-last30days-skill/) <sub>[GitHub](https://github.com/mvanhorn/last30days-skill)</sub> | Research the last 30 days; doctor diagnoses broken sources. | 86.6k | +2.2% |
-| 25 | [hugohe3/ppt-master](https://hotskills.dev/skill/hugohe3-ppt-master/) <sub>[GitHub](https://github.com/hugohe3/ppt-master)</sub> | AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals… | 86.2k | +1.5% |
+| 22 | [career-ops-hq/career-ops](https://hotskills.dev/skill/career-ops-hq-career-ops/) <sub>[GitHub](https://github.com/career-ops-hq/career-ops)</sub> | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings… | 90.2k | +1.3% |
+| 23 | [cloudflare/security-audit-skill](https://hotskills.dev/skill/cloudflare-security-audit-skill/) <sub>[GitHub](https://github.com/cloudflare/security-audit-skill)</sub> | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | 89.7k | +1.6% |
+| 24 | [mvanhorn/last30days-skill](https://hotskills.dev/skill/mvanhorn-last30days-skill/) <sub>[GitHub](https://github.com/mvanhorn/last30days-skill)</sub> | Research the last 30 days; doctor diagnoses broken sources. | 86.9k | +2.2% |
+| 25 | [hugohe3/ppt-master](https://hotskills.dev/skill/hugohe3-ppt-master/) <sub>[GitHub](https://github.com/hugohe3/ppt-master)</sub> | AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals… | 86.4k | +1.6% |
 
 ## New this month
 
@@ -70,16 +70,16 @@ Created in the last 30 days, at least 100 stars, ordered by 24-hour growth. [All
 
 | Skill | What it does | Stars | 24 hours |
 |---|---|--:|--:|
-| [Motionsites-AI/walk-in-skill](https://hotskills.dev/skill/motionsites-ai-walk-in-skill/) <sub>[GitHub](https://github.com/Motionsites-AI/walk-in-skill)</sub> | Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and… | 134 | +91.4% |
-| [DanteboIz420/immersive-section-skill](https://hotskills.dev/skill/danteboiz420-immersive-section-skill/) <sub>[GitHub](https://github.com/DanteboIz420/immersive-section-skill)</sub> | Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven… | 251 | +7.3% |
-| [JLSteenwyk/iris](https://hotskills.dev/skill/jlsteenwyk-iris/) <sub>[GitHub](https://github.com/JLSteenwyk/iris)</sub> | Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode… | 242 | +15.2% |
-| [Bndrwe/andrewframes](https://hotskills.dev/skill/bndrwe-andrewframes/) <sub>[GitHub](https://github.com/Bndrwe/andrewframes)</sub> | HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to… | 209 | — |
-| [andyhuo520/ink-in-motion](https://hotskills.dev/skill/andyhuo520-ink-in-motion/) <sub>[GitHub](https://github.com/andyhuo520/ink-in-motion)</sub> | 万物入画 · Ink in Motion \| 中国工艺微距短片 Skill，含 20 支案例和中英文指南。Create short films with ink… | 136 | +10.6% |
-| [jiajinchen211320-alt/muse-hot-dance-director](https://hotskills.dev/skill/jiajinchen211320-alt-muse-hot-dance-director/) <sub>[GitHub](https://github.com/jiajinchen211320-alt/muse-hot-dance-director)</sub> | Muse 热舞短片导演 Skill：参考图+一句话生成10秒竖屏热舞提示词，构图锁死、五锚点、抽帧验收。抖音1.36万粉、9.87… | 127 | +10.4% |
-| [Newzil-git/3DWorldBuilding.skill](https://hotskills.dev/skill/newzil-git-3dworldbuilding.skill/) <sub>[GitHub](https://github.com/Newzil-git/3DWorldBuilding.skill)</sub> | Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents. | 102 | +8.5% |
-| [ndragun92/gamedev-craft](https://hotskills.dev/skill/ndragun92-gamedev-craft/) <sub>[GitHub](https://github.com/ndragun92/gamedev-craft)</sub> | Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping… | 301 | +7.5% |
-| [ycwdjb599-hub/anime-character-studio](https://hotskills.dev/skill/ycwdjb599-hub-anime-character-studio/) <sub>[GitHub](https://github.com/ycwdjb599-hub/anime-character-studio)</sub> | A Codex skill for building editable Blender characters from artwork and turnarounds. 从原画到可编辑的… | 286 | — |
-| [cayden970207/nb3-pixel-scene-craft](https://hotskills.dev/skill/cayden970207-nb3-pixel-scene-craft/) <sub>[GitHub](https://github.com/cayden970207/nb3-pixel-scene-craft)</sub> | 🏛\<U+FE0F\> Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp… | 266 | +10.4% |
+| [YILING0013/character-rig-craft](https://hotskills.dev/skill/yiling0013-character-rig-craft/) <sub>[GitHub](https://github.com/YILING0013/character-rig-craft)</sub> | 给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本 | 180 | +57.9% |
+| [Motionsites-AI/walk-in-skill](https://hotskills.dev/skill/motionsites-ai-walk-in-skill/) <sub>[GitHub](https://github.com/Motionsites-AI/walk-in-skill)</sub> | Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and… | 190 | +41.8% |
+| [DanteboIz420/immersive-section-skill](https://hotskills.dev/skill/danteboiz420-immersive-section-skill/) <sub>[GitHub](https://github.com/DanteboIz420/immersive-section-skill)</sub> | Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven… | 270 | +7.6% |
+| [JLSteenwyk/iris](https://hotskills.dev/skill/jlsteenwyk-iris/) <sub>[GitHub](https://github.com/JLSteenwyk/iris)</sub> | Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode… | 259 | +7.0% |
+| [Bndrwe/andrewframes](https://hotskills.dev/skill/bndrwe-andrewframes/) <sub>[GitHub](https://github.com/Bndrwe/andrewframes)</sub> | HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to… | 213 | +1.9% |
+| [andyhuo520/ink-in-motion](https://hotskills.dev/skill/andyhuo520-ink-in-motion/) <sub>[GitHub](https://github.com/andyhuo520/ink-in-motion)</sub> | 万物入画 · Ink in Motion \| 中国工艺微距短片 Skill，含 20 支案例和中英文指南。Create short films with ink… | 144 | +5.9% |
+| [jiajinchen211320-alt/muse-hot-dance-director](https://hotskills.dev/skill/jiajinchen211320-alt-muse-hot-dance-director/) <sub>[GitHub](https://github.com/jiajinchen211320-alt/muse-hot-dance-director)</sub> | Muse 热舞短片导演 Skill：参考图+一句话生成10秒竖屏热舞提示词，构图锁死、五锚点、抽帧验收。抖音1.36万粉、9.87… | 140 | +10.2% |
+| [Newzil-git/3DWorldBuilding.skill](https://hotskills.dev/skill/newzil-git-3dworldbuilding.skill/) <sub>[GitHub](https://github.com/Newzil-git/3DWorldBuilding.skill)</sub> | Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents. | 104 | +2.0% |
+| [bmz404/Cash-Article-2-Video](https://hotskills.dev/skill/bmz404-cash-article-2-video/) <sub>[GitHub](https://github.com/bmz404/Cash-Article-2-Video)</sub> | An open-source agent skill that turns articles into narrated tutorials with motion graphics, 15- or… | 102 | +3.0% |
+| [MiniH3/video-skills](https://hotskills.dev/skill/minih3-video-skills/) <sub>[GitHub](https://github.com/MiniH3/video-skills)</sub> | Make your first MiniH3 video from one photo. API examples, updates & 287 video projects… | 100 | +33.3% |
 
 ## For the rest of the team
 
@@ -87,10 +87,10 @@ Skills for marketing, legal, finance and research work, by GitHub stars.
 
 ### Marketing
 
-- [coreyhaines31/marketingskills](https://hotskills.dev/skill/coreyhaines31-marketingskills/) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. · ★ 67.7k · [GitHub](https://github.com/coreyhaines31/marketingskills)
-- [AgriciDaniel/claude-seo](https://hotskills.dev/skill/agricidaniel-claude-seo/) — Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema… · ★ 36.5k · [GitHub](https://github.com/AgriciDaniel/claude-seo)
+- [coreyhaines31/marketingskills](https://hotskills.dev/skill/coreyhaines31-marketingskills/) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. · ★ 67.9k · [GitHub](https://github.com/coreyhaines31/marketingskills)
+- [AgriciDaniel/claude-seo](https://hotskills.dev/skill/agricidaniel-claude-seo/) — Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema… · ★ 36.7k · [GitHub](https://github.com/AgriciDaniel/claude-seo)
 - [phuryn/pm-skills](https://hotskills.dev/skill/phuryn-pm-skills/) — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution… · ★ 28.9k · [GitHub](https://github.com/phuryn/pm-skills)
-- [nexu-io/openmotion](https://hotskills.dev/skill/nexu-io-openmotion/) — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics… · ★ 20.6k · [GitHub](https://github.com/nexu-io/openmotion)
+- [nexu-io/openmotion](https://hotskills.dev/skill/nexu-io-openmotion/) — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics… · ★ 20.7k · [GitHub](https://github.com/nexu-io/openmotion)
 - [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://hotskills.dev/skill/ryze-ai-adgent-open-seo-mcp-claude-skills/) — Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI… · ★ 13.1k · [GitHub](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)
 
 [More marketing skills](https://hotskills.dev/category/marketing/)
@@ -105,8 +105,8 @@ Skills for marketing, legal, finance and research work, by GitHub stars.
 
 ### Finance
 
-- [anthropics/financial-services](https://hotskills.dev/skill/anthropics-financial-services/) — Verify changes to the claude-for-msft-365-install admin scripts and commands by driving them against an… · ★ 42.1k · [GitHub](https://github.com/anthropics/financial-services)
-- [HKUDS/Vibe-Trading](https://hotskills.dev/skill/hkuds-vibe-trading/) — "Vibe-Trading: Your Personal Trading Agent" · ★ 42k · [GitHub](https://github.com/HKUDS/Vibe-Trading)
+- [HKUDS/Vibe-Trading](https://hotskills.dev/skill/hkuds-vibe-trading/) — "Vibe-Trading: Your Personal Trading Agent" · ★ 42.7k · [GitHub](https://github.com/HKUDS/Vibe-Trading)
+- [anthropics/financial-services](https://hotskills.dev/skill/anthropics-financial-services/) — Verify changes to the claude-for-msft-365-install admin scripts and commands by driving them against an… · ★ 42.2k · [GitHub](https://github.com/anthropics/financial-services)
 - [simonlin1212/a-stock-data](https://hotskills.dev/skill/simonlin1212-a-stock-data/) — 当任务需要写代码实际获取A股及相关市场数据时使用——行情/K线/逐笔(腾讯日周月前后复权+分钟线+当日逐笔、通达信官网… · ★ 12.7k · [GitHub](https://github.com/simonlin1212/a-stock-data)
 - [Hithink-Tech-Org/Financial-API](https://hotskills.dev/skill/hithink-tech-org-financial-api/) — 同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI… · ★ 7.4k · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API)
 - [muxuuu/serenity-skill](https://hotskills.dev/skill/muxuuu-serenity-skill/) — Research technology and advanced-manufacturing investments using Serenity-inspired supply-chain bottleneck… · ★ 4.2k · [GitHub](https://github.com/muxuuu/serenity-skill)
@@ -115,7 +115,7 @@ Skills for marketing, legal, finance and research work, by GitHub stars.
 
 ### Research
 
-- [K-Dense-AI/scientific-agent-skills](https://hotskills.dev/skill/k-dense-ai-scientific-agent-skills/) — Turn any AI agent into an AI Scientist. The \#1 Agent Skills library for science, used by 250,000+ scientists… · ★ 61.3k · [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills)
+- [K-Dense-AI/scientific-agent-skills](https://hotskills.dev/skill/k-dense-ai-scientific-agent-skills/) — Turn any AI agent into an AI Scientist. The \#1 Agent Skills library for science, used by 250,000+ scientists… · ★ 61.5k · [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills)
 - [wanshuiyin/Auto-claude-code-research-in-sleep](https://hotskills.dev/skill/wanshuiyin-auto-claude-code-research-in-sleep/) — ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model… · ★ 21.2k · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
 - [Imbad0202/academic-research-skills-codex](https://hotskills.dev/skill/imbad0202-academic-research-skills-codex/) — Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows · ★ 16k · [GitHub](https://github.com/Imbad0202/academic-research-skills-codex)
 - [HKUSTDial/Supervisor-Skills](https://hotskills.dev/skill/hkustdial-supervisor-skills/) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · ★ 15.4k · [GitHub](https://github.com/HKUSTDial/Supervisor-Skills)
@@ -127,21 +127,21 @@ Skills for marketing, legal, finance and research work, by GitHub stars.
 
 ### Engineering
 
-- [mattpocock/skills](https://hotskills.dev/skill/mattpocock-skills/) — Skills for Real Engineers. Straight from my .agents directory. · ★ 355k · [GitHub](https://github.com/mattpocock/skills)
-- [obra/superpowers](https://hotskills.dev/skill/obra-superpowers/) — An agentic skills framework & software development methodology that works. · ★ 342k · [GitHub](https://github.com/obra/superpowers)
-- [NousResearch/hermes-agent](https://hotskills.dev/skill/nousresearch-hermes-agent/) — The agent that grows with you · ★ 275.3k · [GitHub](https://github.com/NousResearch/hermes-agent)
-- [multica-ai/andrej-karpathy-skills](https://hotskills.dev/skill/multica-ai-andrej-karpathy-skills/) — Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code… · ★ 242.6k · [GitHub](https://github.com/multica-ai/andrej-karpathy-skills)
-- [DietrichGebert/ponytail](https://hotskills.dev/skill/dietrichgebert-ponytail/) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · ★ 218k · [GitHub](https://github.com/DietrichGebert/ponytail)
+- [mattpocock/skills](https://hotskills.dev/skill/mattpocock-skills/) — Skills for Real Engineers. Straight from my .agents directory. · ★ 355.8k · [GitHub](https://github.com/mattpocock/skills)
+- [obra/superpowers](https://hotskills.dev/skill/obra-superpowers/) — An agentic skills framework & software development methodology that works. · ★ 342.6k · [GitHub](https://github.com/obra/superpowers)
+- [NousResearch/hermes-agent](https://hotskills.dev/skill/nousresearch-hermes-agent/) — The agent that grows with you · ★ 275.6k · [GitHub](https://github.com/NousResearch/hermes-agent)
+- [multica-ai/andrej-karpathy-skills](https://hotskills.dev/skill/multica-ai-andrej-karpathy-skills/) — Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code… · ★ 242.8k · [GitHub](https://github.com/multica-ai/andrej-karpathy-skills)
+- [DietrichGebert/ponytail](https://hotskills.dev/skill/dietrichgebert-ponytail/) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · ★ 218.5k · [GitHub](https://github.com/DietrichGebert/ponytail)
 
 [More engineering skills](https://hotskills.dev/category/engineering/)
 
 ### Design
 
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://hotskills.dev/skill/nextlevelbuilder-ui-ux-pro-max-skill/) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · ★ 166.6k · [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- [Leonxlnx/taste-skill](https://hotskills.dev/skill/leonxlnx-taste-skill/) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of… · ★ 132.2k · [GitHub](https://github.com/Leonxlnx/taste-skill)
-- [pbakaus/impeccable](https://hotskills.dev/skill/pbakaus-impeccable/) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit… · ★ 129.4k · [GitHub](https://github.com/pbakaus/impeccable)
-- [nexu-io/open-design](https://hotskills.dev/skill/nexu-io-open-design/) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes… · ★ 113.1k · [GitHub](https://github.com/nexu-io/open-design)
-- [cathrynlavery/diagram-design](https://hotskills.dev/skill/cathrynlavery-diagram-design/) — Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine… · ★ 83.5k · [GitHub](https://github.com/cathrynlavery/diagram-design)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://hotskills.dev/skill/nextlevelbuilder-ui-ux-pro-max-skill/) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · ★ 167.8k · [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [Leonxlnx/taste-skill](https://hotskills.dev/skill/leonxlnx-taste-skill/) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of… · ★ 132.6k · [GitHub](https://github.com/Leonxlnx/taste-skill)
+- [pbakaus/impeccable](https://hotskills.dev/skill/pbakaus-impeccable/) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit… · ★ 129.9k · [GitHub](https://github.com/pbakaus/impeccable)
+- [nexu-io/open-design](https://hotskills.dev/skill/nexu-io-open-design/) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes… · ★ 113.2k · [GitHub](https://github.com/nexu-io/open-design)
+- [cathrynlavery/diagram-design](https://hotskills.dev/skill/cathrynlavery-diagram-design/) — Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine… · ★ 83.7k · [GitHub](https://github.com/cathrynlavery/diagram-design)
 
 [More design skills](https://hotskills.dev/category/design/)
 
